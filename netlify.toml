@@ -1,0 +1,12 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain HTML and CSS: there is nothing to install or compile, so there is no
+# build command and the repository root is published as it is.
+[build]
+  publish = "."
+
+# The page is calculator.html and there is no index.html, so serve it at "/".
+[[redirects]]
+  from = "/"
+  to = "/calculator.html"
+  status = 200
